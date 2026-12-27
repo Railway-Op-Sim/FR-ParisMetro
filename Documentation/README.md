@@ -1,6 +1,6 @@
 # Paris Metro
 
-This simulation represents the entire Paris Metro network operated by RATP as of 2020. As such it is a very large simulation! There are 15 lines in total to monitor.
+This simulation includes two renditions of the entire Paris Metro network operated by RATP as of 2023. As such it is a very large simulation! There are 15 lines in total to monitor.
 
 ## Simulation
 
