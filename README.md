@@ -1,7 +1,7 @@
 # Paris Métro, Paris, France
 Representation of the Paris Metro connecting the suburbs of Paris with the city centre.
 
-![Paris Metro](Images/ParisMetro.bmp)
+![Paris Metro](Images/IDFM_ParisMetro_v4.bmp)
 
 ## Current Status
 
